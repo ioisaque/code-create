@@ -1,0 +1,35 @@
+{
+  "id": "CriarQR",
+  "name": "Criar QRcode",
+  "short_name": "Criar QR",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#FFD000",
+  "background_color": "#000000",
+  "icons": [
+    {
+      "src": "https://cdn.isaque.it/assets/icons/qrcode_ideyou_192.png",
+      "sizes": "192x192",
+      "type": "image\/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn.isaque.it/assets/icons/qrcode_ideyou_512.png",
+      "sizes": "512x512",
+      "type": "image\/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/portfolio-logo.png",
+      "sizes": "1080x1080",
+      "type": "image\/png",
+      "purpose": "portfolio"
+    }
+  ],
+  "app_name": "Criador de QRcode",
+  "description": "Um aplicativo rápido e seguro para criar códigos QR e BAR diretamente no seu navegador.",
+  "permissions": [
+    "notifications"
+  ]
+}
